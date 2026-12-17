@@ -54,7 +54,7 @@ typedef OnStartDraggingCard = void Function(
 /// one group to another group.
 // ignore: must_be_immutable
 class AppFlowyBoardController extends ChangeNotifier
-    with EquatableMixin
+    with Equatable
     implements BoardPhantomControllerDelegate, ReoderFlexDataSource {
   AppFlowyBoardController({
     this.onMoveGroup,
